@@ -1,0 +1,12 @@
+// 4. While loop and assignments inside the body
+routine main() is
+  var i : integer is 1;
+  var sum : integer is 0;
+  var limit : integer is 5;
+  while i <= limit loop
+    var step : integer is 1;
+    sum := sum + i;
+    i := i + step;
+  end
+  print sum;
+end

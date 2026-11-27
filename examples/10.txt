@@ -1,0 +1,22 @@
+// 10. Several parameters, routine call as statement, non-chained relations
+routine show(msg : integer, tag : integer) is
+  print msg, tag;
+end
+
+routine inRange(x : integer, lo : integer, hi : integer) : boolean is
+  return x >= lo and x <= hi;
+end
+
+routine main() is
+  var a : integer is 1;
+  var b : integer is 2;
+  var c : integer is 3;
+  if a < b and b < c then
+    show(1, c);
+  else
+    show(0, c);
+  end
+  if inRange(b, a, c) then
+    show(b, 99);
+  end
+end

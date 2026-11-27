@@ -1,0 +1,28 @@
+// 9. Nested record, array of records and boolean not
+type Point is record
+  var x : integer;
+  var y : integer;
+end
+
+type Box is record
+  var corner : Point;
+  var w : integer;
+  var h : integer;
+end
+
+routine main() is
+  var pts : array [2] Point;
+  pts[1].x := 1;
+  pts[1].y := 2;
+  pts[2].x := 3;
+  pts[2].y := 4;
+  var b : Box;
+  b.corner.x := pts[1].x;
+  b.corner.y := pts[1].y;
+  b.w := 10;
+  b.h := 20;
+  var ready : boolean is false;
+  if not ready then
+    print b.corner.x, b.corner.y, b.w, b.h;
+  end
+end

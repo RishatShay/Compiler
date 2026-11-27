@@ -1,0 +1,10 @@
+// 1. Variables, type inference and print
+routine main() is
+  var x : integer is 10;
+  var y is 3.5;
+  var z : real is x;
+  var ok : boolean is true;
+  var name : integer;
+  name := 42;
+  print x, y, z, ok, name;
+end

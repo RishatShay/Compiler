@@ -1,0 +1,11 @@
+// 5. For over a range, reverse and read-only loop variable
+routine main() is
+  var s : integer is 0;
+  for i in 1 .. 5 loop
+    s := s + i;
+  end
+  print s;
+  for j in 1 .. 3 reverse loop
+    print j;
+  end
+end

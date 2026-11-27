@@ -1,0 +1,17 @@
+// 3. If / else, nested if and boolean operators
+routine main() is
+  var n : integer is 7;
+  var flag : boolean is false;
+  if n > 0 and not flag then
+    if n > 5 or n = 0 then
+      print 1;
+    else
+      print 2;
+    end
+  else
+    print 0;
+  end
+  if n /= 0 xor flag then
+    print 3;
+  end
+end

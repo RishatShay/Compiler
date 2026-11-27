@@ -1,0 +1,16 @@
+// 8. Forward declaration, return, unary minus and expression-bodied routine
+routine neg(x : integer) : integer;
+
+routine twice(x : integer) : integer => x * 2;
+
+routine neg(x : integer) : integer is
+  return -x;
+end
+
+routine main() is
+  var v : integer is 8;
+  print neg(v);
+  print -v;
+  print twice(v);
+  print not false;
+end

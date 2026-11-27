@@ -1,0 +1,15 @@
+// 7. Type alias, record and member access
+type Int is integer;
+
+type Point is record
+  var x : integer;
+  var y : integer;
+end
+
+routine main() is
+  var n : Int is 5;
+  var p : Point;
+  p.x := 2;
+  p.y := n;
+  print p.x, p.y;
+end

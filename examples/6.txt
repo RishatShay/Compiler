@@ -1,0 +1,21 @@
+// 6. Arrays, indexing, .size and for-each over array
+routine sumAll(xs : array [] integer) : integer is
+  var total : integer is 0;
+  for i in 1 .. xs.size loop
+    total := total + xs[i];
+  end
+  return total;
+end
+
+routine main() is
+  var a : array [3] integer;
+  a[1] := 10;
+  a[2] := 20;
+  a[3] := 30;
+  print a.size;
+  print a[1], a[2], a[3];
+  print sumAll(a);
+  for v in a loop
+    print v;
+  end
+end
